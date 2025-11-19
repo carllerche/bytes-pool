@@ -1,0 +1,11 @@
+[package]
+name = "bytes-pool"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "A pre-allocated buffer pool"
+repository = "https://github.com/carllerche/bytes-pool"
+readme = "README.md"
+
+[dependencies]
+bytes = "1.11.0"
